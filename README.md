@@ -16,7 +16,7 @@ At TCL, I lead product design for an enterprise Agent platform and contribute to
 
 ## Selected projects
 
-**[Prompt-to-Ontology](https://github.com/wenhaoyu-bryan/Prompt-to-Ontology)** — A runnable Pet Food reference that turns structured data into typed graph objects, evaluates rules with explicit evidence, and routes agent suggestions through human review. [Read the project walkthrough →](https://wenhaoyu-bryan.github.io/projects/prompt-to-ontology/)
+**[Prompt-to-Ontology](https://github.com/wenhaoyu-bryan/Prompt-to-Ontology)** — An open-source design study in how people and coding agents can verify the same business decision. The retail returns demo shows why two orders for the same product can have different outcomes, with each decision traced to its policy and source records. [Read the design notes →](https://github.com/wenhaoyu-bryan/Prompt-to-Ontology/wiki/Retail-Returns-Ontology-Design)
 
 **[Agent Anatomy](https://github.com/wenhaoyu-bryan/agent-anatomy)** — Five interactive visual essays that replay an agent's loop, failure modes, web retrieval, memory, and teamwork using one open trace format. [Explore the interactive site →](https://wenhaoyu-bryan.github.io/agent-anatomy/)
 
