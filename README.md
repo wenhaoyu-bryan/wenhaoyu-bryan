@@ -1,23 +1,36 @@
-<div align="center">
+<p>
+<a href="https://wenhaoyu-bryan.github.io/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg" />
-    <img src="./assets/profile-banner-light.svg" alt="Current work at TCL: enterprise Agent platform product design and industrial ontology platform design research" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/coast-dusk-compact.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/coast-dusk-compact-still.svg" />
+    <source media="(max-width: 640px) and (prefers-reduced-motion: no-preference)" srcset="./assets/coast-day-compact.svg" />
+    <source media="(max-width: 640px)" srcset="./assets/coast-day-compact-still.svg" />
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/coast-dusk.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/coast-dusk-still.svg" />
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/coast-day.svg" />
+    <img width="100%" src="./assets/coast-day-still.svg" alt="Wenhao Yu — A homepage you can walk into. Step inside my seaside camper." />
   </picture>
-  <h1>Wenhao Yu · Bryan</h1>
-  <p>
-    <a href="https://wenhaoyu-bryan.github.io/">Portfolio</a> ·
-    <a href="https://www.linkedin.com/in/wenhaoyu-bryan/">LinkedIn</a> ·
-    <a href="https://wenhaoyu-bryan.github.io/zh/about/">中文介绍</a>
-  </p>
-</div>
+</a>
+</p>
 
-At TCL, I lead product design for an enterprise Agent platform and contribute to the design and research of an industrial ontology platform. My independent projects, Prompt-to-Ontology and Agent Anatomy, are smaller public experiments in graph modeling, review, and understanding how agents behave.
+I built [Coastal Home](https://wenhaoyu-bryan.github.io/) to see how far I could push AI-assisted coding. [中文版](https://wenhaoyu-bryan.github.io/zh/)
 
-## Selected projects
+<details>
+<summary><strong>Look around the camper</strong></summary>
 
-**[Prompt-to-Ontology](https://github.com/wenhaoyu-bryan/Prompt-to-Ontology)** — An open-source design study in how people and coding agents can verify the same business decision. The retail returns demo shows why two orders for the same product can have different outcomes, with each decision traced to its policy and source records. [Read the design notes →](https://github.com/wenhaoyu-bryan/Prompt-to-Ontology/wiki/Retail-Returns-Ontology-Design)
+<p align="center">
+  <br />
+  <a href="https://wenhaoyu-bryan.github.io/?scene=music"><img width="32%" src="./assets/vinyl.svg" alt="Choose a record"></a>
+  <a href="https://wenhaoyu-bryan.github.io/posts/what-industrial-ai-customers-still-need/"><img width="32%" src="./assets/notebook.svg" alt="Read my journal"></a>
+  <a href="https://wenhaoyu-bryan.github.io/?scene=court"><img width="32%" src="./assets/ball.svg" alt="Play basketball by the sea"></a>
+</p>
 
-**[Agent Anatomy](https://github.com/wenhaoyu-bryan/agent-anatomy)** — Five interactive visual essays that replay an agent's loop, failure modes, web retrieval, memory, and teamwork using one open trace format. [Explore the interactive site →](https://wenhaoyu-bryan.github.io/agent-anatomy/)
+[See how the room works](https://wenhaoyu-bryan.github.io/projects/coastal-home/) · [Build your own with Coastal Home](https://github.com/wenhaoyu-bryan/Coastal-Home)
 
-[Current work](https://wenhaoyu-bryan.github.io/work/) · [Writing](https://wenhaoyu-bryan.github.io/posts/) · [Email me](mailto:wenhaoyu.bryan@gmail.com)
+</details>
+
+**[Prompt-to-Ontology](https://wenhaoyu-bryan.github.io/Prompt-to-Ontology/#demo)** · Two shoppers try to return identical lamps on day 20. Why does only one qualify?
+
+**[Agent Anatomy](https://wenhaoyu-bryan.github.io/agent-anatomy/episodes/how-an-agent-works/)** · Follow an agent as it tracks down a bug on a product page.
+
+[What do industrial AI customers still need from us?](https://wenhaoyu-bryan.github.io/posts/what-industrial-ai-customers-still-need/) · [中文原文](https://wenhaoyu-bryan.github.io/zh/posts/what-industrial-ai-customers-still-need/)
