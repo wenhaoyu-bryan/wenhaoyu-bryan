@@ -1,14 +1,10 @@
 <p>
 <a href="https://wenhaoyu-bryan.github.io/">
   <picture>
-    <source media="(max-width: 640px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/coast-dusk-compact.svg" />
-    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/coast-dusk-compact-still.svg" />
-    <source media="(max-width: 640px) and (prefers-reduced-motion: no-preference)" srcset="./assets/coast-day-compact.svg" />
-    <source media="(max-width: 640px)" srcset="./assets/coast-day-compact-still.svg" />
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/coast-dusk.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/coast-dusk-still.svg" />
-    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/coast-day.svg" />
-    <img width="100%" src="./assets/coast-day-still.svg" alt="Wenhao Yu — A homepage you can walk into. Step inside my seaside camper." />
+    <source media="(max-width: 640px) and (prefers-reduced-motion: no-preference)" srcset="./assets/coast-banner-compact.svg" />
+    <source media="(max-width: 640px)" srcset="./assets/coast-banner-compact-still.svg" />
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/coast-banner.svg" />
+    <img width="100%" src="./assets/coast-banner-still.svg" alt="Wenhao Yu — A homepage you can walk into. Step inside my seaside camper." />
   </picture>
 </a>
 </p>
